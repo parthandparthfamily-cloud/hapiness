@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+project/audio/*.wav
+project/preview/*.png
